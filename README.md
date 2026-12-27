@@ -1,1 +1,1 @@
-# stellix-demo-project
+# Vostro Demo Project
